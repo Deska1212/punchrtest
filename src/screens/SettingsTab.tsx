@@ -1,5 +1,5 @@
 import { View, Text, TouchableOpacity } from 'react-native'
-import { Theme, ColorTokens } from '../theme'
+import type { Theme, ColorTokens } from '../theme'
 
 type Props = {
   theme: Theme

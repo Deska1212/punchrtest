@@ -1,5 +1,5 @@
 import { View, Text } from 'react-native'
-import { ColorTokens } from '../theme'
+import type { ColorTokens } from '../theme'
 
 type Todo = {
   id: string

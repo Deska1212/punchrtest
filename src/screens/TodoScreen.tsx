@@ -8,7 +8,8 @@ import {
 } from 'react-native'
 import DashboardTab from './DashboardTab'
 import SettingsTab from './SettingsTab'
-import { Theme, colors, ColorTokens } from '../theme'
+import { colors } from '../theme'
+import type { Theme, ColorTokens } from '../theme'
 
 type Tab = 'tasks' | 'dashboard' | 'settings'
 type Filter = 'all' | 'active' | 'completed'
